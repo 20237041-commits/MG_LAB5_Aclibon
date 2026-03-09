@@ -15,7 +15,7 @@ function Home() {
       <CarouselFadeExample />
 
       <br />
-      <h1 style={{ textAlign: 'center' }}>Upgrade Your Driving Experience</h1>
+      <h1 style={{ textAlign: "center" }}>Upgrade Your Driving Experience</h1>
 
       {/* The Form only lives here now */}
       <EventHandling />
